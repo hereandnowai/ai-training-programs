@@ -1,0 +1,18 @@
+# Compiled output
+*.pyc
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Temp files
+*.tmp
+*.bak
+
+# Social media content
+social-media-content/
